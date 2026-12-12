@@ -1,111 +1,176 @@
-# 👨🏽‍💻 José Bentos
+# 👩🏻‍💻 Larissa Kich
 
-### Desenvolvedor de Software | Analista de Sistemas | Tecnologia & Finanças
+**`Desenvolvedora FullStack`**
 
-Sou José Bentos, estudante de Informática de Gestão Financeira no ISAF, com foco no desenvolvimento de software, análise de sistemas e criação de soluções tecnológicas para empresas.
-
-Trabalho com desenvolvimento de aplicações e sistemas de gestão, procurando transformar necessidades empresariais em soluções funcionais, eficientes e organizadas.
-
-Tenho conhecimentos em programação, bases de dados, gestão de sistemas de informação e processos financeiros e contabilísticos. Atualmente, estou a aprofundar os meus conhecimentos em **Java, Spring Boot, desenvolvimento backend e Cloud Computing**, com o objetivo de desenvolver soluções empresariais cada vez mais robustas e escaláveis.
-
-O meu interesse está na interseção entre tecnologia e negócios: desenvolver sistemas que simplifiquem processos, melhorem a gestão da informação e contribuam para a eficiência das organizações.
-
----
-
-### 🌐 Conecta-te comigo
+Me chamo Larissa Vitória Kich, tenho 20 anos e sou natural do Rio Grande do Sul. Concluí o ensino médio no IFRS, com o curso técnico em informática. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na PUCRS. Sou apaixonada por tecnologia e compartilho meu conhecimento através do meu canal no YouTube "[Larissa Kich](https://www.youtube.com/@larissakich)", onde ensino a criar projetos web, e também através do Instagram, com o perfil chamado "[Dev em Dev](https://www.instagram.com/dev_em_dev/)".
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/jos%C3%A9-bentos-79686b383/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/josebentos2004-tech">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.instagram.com/josebentos29/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+    <a href="https://www.youtube.com/@larissakich?sub_confirmation=1">
+        <img 
+            alt="youtube subscribers" 
+            title="Inscreva-se no meu canal" 
+            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E05D44&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
+        />
+    </a>
+    <a href="https://www.youtube.com/@larissakich">
+        <img 
+            alt="youtube views" 
+            title="Vizualizações no YouTube" 
+            src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"
+        />
+    </a> 
+    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
+        <img 
+            alt="Total de estrelas" 
+            title="Total de estrelas GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/stars/Larissakich?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+        />
+    </a>
+    <a href="https://github.com/Larissakich?tab=followers">
+        <img 
+            alt="Seguidores" 
+            title="Me siga no GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/followers/Larissakich?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+        />
+    </a>
 </p>
 
 ---
 
-### 💻 Linguagens de Programação
+### 🤖 Linguagens e Tecnologias
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,php,html,css" alt="Programming Languages"/>
-</p>
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="TypeScript"
+    title="TypeScript" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="React"
+    title="React" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Next.js" 
+    title="Next.js"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Tailwind" 
+    title="Tailwind"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="SASS" 
+    title="SASS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="PHP" 
+    title="PHP"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Laravel" 
+    title="Laravel"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JQuery" 
+    title="JQuery"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
 
-### ⚙️ Frameworks e Tecnologias
+<br/>
+<br/>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,bootstrap" alt="Frameworks and Technologies"/>
-</p>
+### 📊 Estatísticas
 
-### 🗄️ Bases de Dados
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats.vercel.app/api?username=Larissakich&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+  />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgresql" alt="Databases"/>
-</p>
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissakich&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+  />
 
-### 🛠️ Ferramentas e Ambiente de Desenvolvimento
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,docker,linux" alt="Development Tools"/>
-</p>
-
-### ☁️ Áreas de Interesse e Desenvolvimento
-
-- Desenvolvimento Backend e APIs REST.
-- Arquitetura e Engenharia de Software.
-- Sistemas de Gestão Empresarial.
-- Cloud Computing e Infraestrutura.
-- Gestão Financeira e Contabilidade.
-- Automação e otimização de processos empresariais.
-
----
-
-### 🚀 Projetos e Desenvolvimento
-
-Acredito que a melhor forma de demonstrar conhecimento técnico é através de projetos reais.
-
-Tenho interesse especial no desenvolvimento de:
-
-- Sistemas de gestão empresarial.
-- Sistemas de gestão financeira e contabilística.
-- Aplicações web e plataformas administrativas.
-- APIs e serviços backend.
-- Aplicações orientadas à gestão de informação.
-
-📂 **Explora os meus projetos:**
-
-[![Repositories](https://img.shields.io/badge/Explorar%20Repositórios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/josebentos2004-tech?tab=repositories)
-
----
-
-### 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=josebentos2004-tech&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="GitHub Statistics"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josebentos2004-tech&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=josebentos2004-tech&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-</p>
-
----
-
-### 🎯 Objetivo
-
-Continuar a evoluir como profissional de tecnologia, desenvolver soluções de software com impacto real nas organizações e contribuir para a transformação digital através da inovação, engenharia de software e gestão eficiente da informação.
-
-**Tecnologia para resolver problemas. Software para criar valor.**
-
----
-
-<p align="center">
-  <b>José Bentos</b><br/>
-  <i>Software Development · Systems Analysis · Technology & Finance</i><br/><br/>
-  <a href="https://github.com/josebentos2004-tech">GitHub</a> •
-  <a href="https://www.linkedin.com/in/jos%C3%A9-bentos-79686b383/">LinkedIn</a> •
-  <a href="https://www.instagram.com/josebentos29/">Instagram</a>
 </p>

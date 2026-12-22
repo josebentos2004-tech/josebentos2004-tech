@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Full Stack`**
 
-Me chamo José Bentos, sou estudante de Informática de Gestão Financeira no ISAF, em Angola. Trabalho com desenvolvimento de software e criação de sistemas de gestão. Tenho interesse em tecnologia, análise de sistemas e soluções empresariais, aprofundando actualmente os meus conhecimentos em Java, Spring Boot e desenvolvimento Backend.
+Sou José Bentos, Desenvolvedor de Software e Analista de Sistemas, com foco em desenvolvimento Backend, aplicações empresariais, sistemas de gestão, bases de dados e optimização de processos de negócio. Actuo com Java, Spring Boot e tecnologias de desenvolvimento de software, complementando o meu perfil com conhecimentos em Cloud Computing e Huawei Cloud..
 
 <p align="left">
     <a href="https://github.com/josebentos2004-tech?tab=repositories&sort=stargazers">
